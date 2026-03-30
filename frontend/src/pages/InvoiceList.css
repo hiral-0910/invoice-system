@@ -1,0 +1,133 @@
+.invoice-list-container {
+  padding: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.invoice-list-container h2 {
+  margin-bottom: 25px;
+}
+
+/* Table */
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 1px solid #eee;
+}
+
+.invoice-table th {
+  text-align: left;
+  padding: 14px;
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+.invoice-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.invoice-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.inv-no {
+  color: #3b5bff;
+  font-weight: 600;
+}
+
+/* Action column width */
+.invoice-table td:last-child {
+  min-width: 260px;
+}
+
+/* Buttons */
+.edit-btn,
+.pdf-btn,
+.soft-btn,
+.hard-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 12px;
+  margin: 3px 4px;
+  white-space: nowrap;
+}
+
+.edit-btn { background: #3b5bff; }
+.pdf-btn { background: #22c55e; }
+.soft-btn { background: #20c997; }
+.hard-btn { background: #fa5252; }
+
+.edit-btn:hover,
+.pdf-btn:hover,
+.soft-btn:hover,
+.hard-btn:hover {
+  opacity: 0.9;
+}
+
+
+/*.invoice-list-container {
+  padding: 30px;
+}
+
+.invoice-list-container h2 {
+  margin-bottom: 20px;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.invoice-table th {
+  text-align: left;
+  padding: 12px;
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+.invoice-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.inv-no {
+  color: #3b5bff;
+  font-weight: 600;
+}
+
+
+.edit-btn {
+  background: #3b5bff;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.soft-btn {
+  background: #20c997;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hard-btn {
+  background: #fa5252;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}*/
+

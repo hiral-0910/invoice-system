@@ -1,0 +1,30 @@
+/* Header bar */
+.layout-header {
+  background: #3b5bff;
+  padding: 18px 35px;
+  margin-bottom: 25px;
+}
+
+/* Button container */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Buttons */
+.nav-buttons button {
+  background: #ffffff;
+  color: #3b5bff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.nav-buttons button:hover {
+  opacity: 0.9;
+}
+
